@@ -180,7 +180,7 @@ Papa.parse(csvUrl, {
                         stroke: false,        // <- Rand komplett ausschalten                        
                         color: 'lightblue',
                         fillColor: 'blue',
-                        fillOpacity: 0.04,
+                        fillOpacity: 0.03,
                         weight: 1
                     });
                     circle.bindPopup(`Radius von ${name}: ${radiusKm} km`);
